@@ -1,0 +1,88 @@
+/* app/call/[freq]/page.module.css */
+
+.main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; /* 縦方向も中央寄せ */
+  align-items: center;
+  background: #0b1020;
+  color: #f5f5f5;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.panel {
+  width: 100%;
+  max-width: 420px;
+  background: #111827;
+  border-radius: 16px;
+  padding: 24px 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: center;
+}
+
+.title {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  margin: auto;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  font-family: ui-serif;
+}
+
+/* ランプ＋ボタンをまとめた中央ブロック */
+.centerBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.lampRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.lamp {
+  margin: 0 auto;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: #222;
+  border: 1px solid #4b5563;
+}
+
+.lampOn {
+  margin: 0 auto;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: #facc15;
+  box-shadow: 0 0 16px rgba(250, 204, 21, 0.9);
+}
+
+.lampLabel {
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+.sendButton {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 9999px;
+  border: 1px solid #4b5563;
+  background: #1f2937;
+  color: #f9fafb;
+  cursor: pointer;
+  min-width: 160px;
+  text-align: center;
+  cursor: pointer;
+}
